@@ -19,6 +19,8 @@ export type CaseStudy = {
   /** Its page is /work/<slug>, and its story on Our Work is /work#<slug>. */
   slug: string;
   client: string;
+  /** The h1 on its own page: the client's own result. */
+  headline: string;
   /** For the logo strip on Home, where the full name is too long. */
   shortName?: string;
   /** What and where, as under the name on Our Work. */
@@ -42,4 +44,13 @@ export type CaseStudy = {
   note?: string;
   results: string[];
   quote?: { text: string; person: string; role: string };
+  /* Wording for its own page. All optional, so more can be added later. Without them the page uses `before` and `work`. */
+  /** The heading over `background` and `before`. Default: "Before". */
+  beforeHeading?: string;
+  /** The heading over the joined dots. Default: "What we did". */
+  didHeading?: string;
+  /** One dot each, with a line under it. Default: each item in `work`, with no line. */
+  jobs?: { title: string; text?: string }[];
+  /** A second line from the same person, under the quote. */
+  quoteMore?: string;
 };

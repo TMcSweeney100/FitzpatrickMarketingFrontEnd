@@ -10,6 +10,7 @@ export const work: CaseStudy[] = [
   {
     slug: "west-lake",
     client: "West Lake Aqua Park",
+    headline: "47% more sales for West\u00a0Lake Aqua\u00a0Park.",
     about: "Outdoor waterpark on Lough Derg, Killaloe, Co. Clare",
     logo: westLake,
     place: { lat: 52.807, lng: -8.443 },
@@ -23,7 +24,16 @@ export const work: CaseStudy[] = [
       { alt: "", shot: "Wide view of the park and Lough Derg from above or from the hill" },
     ],
     background: [
-      "West Lake is an outdoor waterpark on Lough Derg, just outside Killaloe, Co. Clare. It opened in 2019 and runs every summer for families, groups and tourists.",
+      "West Lake opened in 2019, just outside Killaloe. It runs every summer for families, groups and tourists, and brings people into the town.",
+    ],
+    beforeHeading: "One short summer to make it work.",
+    didHeading: "So we joined it all up.",
+    jobs: [
+      { title: "Planned the season", text: "From the first weeks to one last push at the end." },
+      { title: "Took photos and video", text: "Out at the park, for the posts and the ads." },
+      { title: "Ran the ads", text: "On Facebook, Instagram and Google." },
+      { title: "Organised radio and newspapers", text: "Part of the same plan as everything online." },
+      { title: "Watched the weather", text: "When it changed, or the results did, so did the plan." },
     ],
     before:
       "A short summer season that depends on the weather. The marketing wasn’t joined up, and it couldn’t change quickly when the forecast did.",
@@ -41,10 +51,12 @@ export const work: CaseStudy[] = [
       "A clear plan ready for the next season",
     ],
     quote: { text: "Working with Finn this year made a huge difference to the season.", person: "Wayne Slattery", role: "Owner" },
+    quoteMore: "It was a hands on approach and what we have learned for next season will be invaluable.",
   },
   {
     slug: "basecamp",
     client: "Basecamp Adventure Park",
+    headline: "50% more bookings for Basecamp, in six weeks.",
     about: "Outdoor paintball park, Shanagolden, Co. Limerick",
     logo: basecamp,
     place: { lat: 52.567, lng: -9.1 },
@@ -88,6 +100,7 @@ export const work: CaseStudy[] = [
   {
     slug: "daffys-bar",
     client: "Daffy’s Bar",
+    headline: "300+ new followers for Daffy’s Bar, on every platform.",
     about: "Local bar, Croom, Co. Limerick",
     logo: daffys,
     place: { lat: 52.518, lng: -8.717 },
@@ -125,6 +138,7 @@ export const work: CaseStudy[] = [
   {
     slug: "essential-bathrooms",
     client: "Essential Bathrooms & Tiles",
+    headline: "Essential Bathrooms, posting again.",
     shortName: "Essential Bathrooms",
     about: "Bathroom and tile showroom, Ballysimon, Limerick",
     logo: essential,
