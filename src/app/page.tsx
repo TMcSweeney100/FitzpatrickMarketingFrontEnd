@@ -43,7 +43,10 @@ export default function HomePage() {
 
       <section className="bg-soft py-section">
         <div className="shell">
-          <h2>{home.offer.heading}</h2>
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2>{home.offer.heading}</h2>
+            <Link href="/get-online" className="link-more">{home.offer.link}</Link>
+          </div>
           <p className="mt-4 max-w-[56ch] text-sub text-mute">{home.offer.sub}</p>
           <div className="mt-[52px] grid grid-cols-3 gap-7 max-md:grid-cols-1">
             {home.offer.items.map((item, index) => {

@@ -9,6 +9,7 @@ export const home = {
   logosLabel: "We’ve worked with",
   offer: {
     heading: "Three things, done for you",
+    link: "See how we get you online",
     sub: "Everywhere people look for a business like yours. This bakery is made up, to show you what you’d get.",
     items: [
       { title: "A website", text: "What you do, when you’re open and how to reach you. It works on every phone." },
