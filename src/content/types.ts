@@ -27,6 +27,8 @@ export type CaseStudy = {
   about: string;
   logo: StaticImageData;
   place: { lat: number; lng: number };
+  /** The town's name in Irish and English, for the road sign on About. */
+  town: { ga: string; en: string };
   /** The label on its map pin, and which side of the pin it sits. */
   tag: { label: string; text: string; side: "left" | "right" | "below" };
   /** The figure on Home and Marketing, in their wording. */

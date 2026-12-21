@@ -14,7 +14,7 @@ export const finn = {
   tiedIn: { ask: "The shortest time you can sign up for, and how you stop." },
   training: { ask: "What the training covers, where it happens and how long it takes." },
   essentialResult: { ask: "A real result for Essential Bathrooms, to replace “8 weeks”." },
-  background: { ask: "A few lines about Finn: his background, and why he started the business." },
+  background: { ask: "A few lines about him: where he’s from, what he did before this, and what made him start. In his own words, if he can." },
   ringHours: { ask: "The days and hours people can ring." },
   replyTime: { ask: "How soon he gets back to people." },
   enquiryKeep: { ask: "How long we keep enquiry emails." },

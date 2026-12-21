@@ -9,6 +9,7 @@ import type { CaseStudy } from "./types";
 export const work: CaseStudy[] = [
   {
     slug: "west-lake",
+    town: { ga: "Cill Dalua", en: "Killaloe" },
     client: "West Lake Aqua Park",
     headline: "47% more sales for West\u00a0Lake Aqua\u00a0Park.",
     about: "Outdoor waterpark on Lough Derg, Killaloe, Co. Clare",
@@ -55,6 +56,7 @@ export const work: CaseStudy[] = [
   },
   {
     slug: "basecamp",
+    town: { ga: "Seanghualainn", en: "Shanagolden" },
     client: "Basecamp Adventure Park",
     headline: "50% more bookings for Basecamp, in six weeks.",
     about: "Outdoor paintball park, Shanagolden, Co. Limerick",
@@ -99,6 +101,7 @@ export const work: CaseStudy[] = [
   },
   {
     slug: "daffys-bar",
+    town: { ga: "Cromadh", en: "Croom" },
     client: "Daffy’s Bar",
     headline: "300+ new followers for Daffy’s Bar, on every platform.",
     about: "Local bar, Croom, Co. Limerick",
@@ -137,6 +140,7 @@ export const work: CaseStudy[] = [
   },
   {
     slug: "essential-bathrooms",
+    town: { ga: "Béal Átha Síomoin", en: "Ballysimon" },
     client: "Essential Bathrooms & Tiles",
     headline: "Essential Bathrooms, posting again.",
     shortName: "Essential Bathrooms",
