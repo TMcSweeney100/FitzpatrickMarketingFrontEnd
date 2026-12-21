@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 
 const pages = [
   "/", "/get-online", "/marketing", "/work", "/work/west-lake", "/work/basecamp",
-  "/work/daffys-bar", "/work/essential-bathrooms", "/about", "/contact",
+  "/work/daffys-bar", "/work/essential-bathrooms", "/about", "/contact", "/privacy",
 ];
 
 for (const path of pages) {
