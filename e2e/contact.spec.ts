@@ -46,3 +46,30 @@ test("shows a way to reach us when sending fails", async ({ page }) => {
     await expect(page.getByText(/Your message didn’t send/)).toBeVisible({ timeout: 1000 });
   }).toPass();
 });
+
+test("quick picks add to the message and take out again", async ({ page }) => {
+  await page.goto("/contact");
+  const pick = page.getByRole("button", { name: "a website" });
+  const message = page.getByLabel("What can we help with?");
+  await expect(pick).toHaveAttribute("aria-pressed", "false");
+  await pick.click();
+  await expect(message).toHaveValue("a website");
+  await expect(pick).toHaveAttribute("aria-pressed", "true");
+  await pick.click();
+  await expect(message).toHaveValue("");
+  await expect(pick).toHaveAttribute("aria-pressed", "false");
+});
+
+test("message sent shows the details back and moves focus to the form region", async ({ page }) => {
+  await page.route("**/api/enquiry", (route) => route.fulfill({ json: { ok: true } }));
+  await page.goto("/contact");
+  await page.getByLabel("Your name").fill("Mary Ryan");
+  await page.getByLabel("Phone").fill("087 000 0000");
+  await expect(async () => {
+    await page.getByRole("button", { name: "Send message" }).click();
+    await expect(page.getByRole("heading", { name: "Message sent" })).toBeVisible({ timeout: 1000 });
+  }).toPass();
+  await expect(page.getByRole("status")).toContainText("Mary Ryan");
+  await expect(page.getByRole("status")).toContainText("087 000 0000");
+  await expect(page.getByRole("region", { name: "Enquiry form" })).toBeFocused();
+});

@@ -25,6 +25,7 @@ export function Turnstile({ onToken }: { onToken: (token: string) => void }) {
     const id = api.render(box.current, {
       sitekey: process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY,
       theme: "light",
+      appearance: "interaction-only",
       callback: onToken,
       "expired-callback": () => onToken(""),
       "error-callback": () => onToken(""),
@@ -38,7 +39,7 @@ export function Turnstile({ onToken }: { onToken: (token: string) => void }) {
         src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
         onReady={() => setReady(true)}
       />
-      <div ref={box} className="min-h-[65px]" />
+      <div ref={box} />
     </>
   );
 }
