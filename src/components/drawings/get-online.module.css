@@ -1,0 +1,90 @@
+/*
+ * The made-up Oakfield Bakery pictures on Get Online. Copied from docs/mockups/get-online.html,
+ * with the mock-up's variables written out (a CSS module can't rely on the theme's).
+ */
+
+/* Hero: one search, before and after */
+.look { display: grid; grid-template-columns: 5fr 7fr; gap: 22px 20px; align-items: start; font-size: 15px; line-height: 1.4; }
+.find { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; height: 64px; border-radius: 32px; background: #fff; padding: 0 26px; font-size: 19px; box-shadow: 0 0 0 1px #0000000f, 0 30px 60px -24px #0b122640; }
+.find svg { width: 21px; height: 21px; color: #5d636e; flex: none; }
+.look h2 { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.35; margin-bottom: 12px; }
+.look h2 span { display: block; font-weight: 400; color: #5d636e; }
+.res { background: #fff; border-radius: 18px; padding: 20px; overflow: hidden; }
+.res strong { display: block; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
+.res small { font-size: 14px; color: #5d636e; }
+.res dl { margin-top: 14px; }
+.res dl div { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid #e3e5ea; }
+.res dt { color: #5d636e; }
+.res dd { margin: 0; text-align: right; }
+.no strong, .no dd { color: #5d636e; }
+.yes { box-shadow: 0 0 0 1px #0000000f, 0 30px 60px -24px #0b122640; }
+.yes dd { font-weight: 600; }
+.yes dl div:last-child { padding-bottom: 0; }
+.pics { display: grid; grid-template-columns: 1.7fr 1fr; grid-template-rows: 88px 88px; gap: 4px; margin: -20px -20px 18px; }
+.pics i { display: grid; place-items: center; overflow: hidden; }
+.pics i:first-child { grid-row: 1 / 3; }
+.pics svg { display: block; }
+.acts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 14px; }
+.acts span { background: #f3f4f6; border-radius: 9px; text-align: center; padding: 10px 0; font-size: 13px; font-weight: 600; }
+.acts span:first-child { background: #111317; color: #fff; }
+.note { grid-column: 1 / -1; font-size: 15px; color: #5d636e; }
+
+/* Google: the map with the route */
+.map { display: block; }
+
+/* Website: three pages of it, stepped */
+.pages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding-bottom: 72px; }
+.pg { height: 450px; border-radius: 26px; overflow: hidden; background: #fbf6ee; color: #2d1d15; box-shadow: 0 0 0 1px #0000000f, 0 30px 60px -24px #0b122640; font-size: 13.5px; line-height: 1.4; display: flex; flex-direction: column; }
+.pg:nth-child(2) { transform: translateY(36px); }
+.pg:nth-child(3) { transform: translateY(72px); }
+.top { height: 166px; background: #2d1d15; overflow: hidden; flex: none; position: relative; }
+.top svg { display: block; position: absolute; width: 236px; height: 236px; left: 50%; top: 6px; transform: translateX(-50%); }
+.bd { padding: 18px 16px 16px; display: flex; flex-direction: column; flex: 1; }
+.pg strong { font: 400 22px/1.1 var(--font-young), Georgia, serif; margin-bottom: 8px; }
+.ln { display: flex; justify-content: space-between; gap: 8px; padding: 9px 0; border-top: 1px solid #e8dccb; }
+.ln b { font-weight: 600; white-space: nowrap; }
+.pg u { text-decoration: none; display: block; margin-top: auto; background: #2d1d15; color: #fbf6ee; border-radius: 9px; text-align: center; font-weight: 600; padding: 11px 6px; }
+.field { margin-top: 10px; color: #6b5547; }
+.field span { display: block; margin-top: 4px; background: #fff; border: 1px solid #e0d0bb; border-radius: 8px; padding: 8px 10px; color: #2d1d15; }
+.bake { height: 118px; flex: none; background: #b5432c; color: #fff6ea; display: flex; align-items: end; padding: 16px; font: 400 24px/1.08 var(--font-young), Georgia, serif; }
+
+/* Social: a post and a message */
+.feed { position: relative; padding: 0 150px 56px 0; }
+.post { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 0 0 1px #0000000f, 0 30px 60px -24px #0b122640; font-size: 15px; line-height: 1.45; }
+.who { display: flex; align-items: center; gap: 12px; padding: 14px 18px; font-weight: 600; }
+.who span { width: 40px; height: 40px; border-radius: 50%; background: #2d1d15; color: #f0bd78; font: 400 22px/40px var(--font-young), Georgia, serif; text-align: center; }
+.tray { background: #34445a; aspect-ratio: 1.18; overflow: hidden; position: relative; }
+.tray svg { display: block; position: absolute; width: 47%; aspect-ratio: 1; }
+.cap { padding: 16px 18px 22px; max-width: 30ch; }
+.chat { position: absolute; right: 0; bottom: 0; width: 300px; background: #fff; border-radius: 20px; box-shadow: 0 0 0 1px #0000000f, 0 30px 60px -24px #0b122640; padding: 18px; font-size: 15px; line-height: 1.4; display: grid; gap: 8px; }
+.chat b { font-weight: 600; padding-bottom: 4px; }
+.chat span { justify-self: start; background: #f3f4f6; border-radius: 16px 16px 16px 5px; padding: 10px 14px; max-width: 88%; }
+.chat span.me { justify-self: end; background: #111317; color: #fff; border-radius: 16px 16px 5px 16px; }
+
+@media (max-width: 1180px) {
+  .pages { gap: 12px; }
+  .feed { padding-right: 90px; }
+  .chat { width: 250px; }
+  .cap { max-width: 236px; }
+}
+@media (max-width: 900px) {
+  .feed { padding-right: 120px; }
+  .chat { width: 300px; }
+  .cap { max-width: none; }
+  .tray { aspect-ratio: 1.4; }
+  .tray svg { width: 42%; }
+}
+@media (max-width: 600px) {
+  .look { grid-template-columns: 1fr; }
+  .no dl { display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; }
+  .pages { grid-template-columns: 1fr 1fr; gap: 14px; padding-bottom: 28px; }
+  .pg:nth-child(2) { transform: translateY(28px); }
+  .pg:nth-child(3) { display: none; }
+  .bd { padding: 16px 13px 14px; }
+  .pg strong { font-size: 20px; }
+  .feed { padding: 0; }
+  .chat { position: relative; width: min(300px, 88%); margin: -18px 0 0 auto; }
+  .cap { padding-bottom: 38px; }
+  .tray { aspect-ratio: 1.18; }
+  .tray svg { width: 47%; }
+}

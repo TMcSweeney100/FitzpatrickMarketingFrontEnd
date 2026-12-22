@@ -1,0 +1,26 @@
+/* "Message sent": the message with the gaps filled in. Mock-up: contact.html .sent */
+.mark {
+  color: inherit;
+  background: linear-gradient(var(--color-amber), var(--color-amber)) 0 92% / 100% 4px no-repeat;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.tickPath {
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 30;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tick { animation: pop 0.35s cubic-bezier(0.3, 1.5, 0.6, 1) both; }
+  .tickPath { animation: draw 0.3s 0.25s ease-out both; }
+  .mark { animation: rule 0.45s calc(0.4s + var(--i) * 0.14s) ease-out both; }
+}
+
+@keyframes pop { from { transform: scale(0.4); opacity: 0; } }
+@keyframes draw { from { stroke-dashoffset: 30; } }
+@keyframes rule { from { background-size: 0 4px; } }
