@@ -52,6 +52,8 @@
 }
 
 @layer base {
+  /* Leaves room for the menu bar, so it never covers what you jump or tab to */
+  html { scroll-padding-top: var(--spacing-header); }
   body {
     background: var(--color-white);
     color: var(--color-ink);

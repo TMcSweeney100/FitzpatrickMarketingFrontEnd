@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import motion from "../amber-line.module.css";
 import styles from "./get-online.module.css";
 
 type Words = { title: string; sub: string };
@@ -57,15 +58,17 @@ export function RouteMap({ className }: { className?: string }) {
         <path d="M880 330C886 280 872 240 872 190L860 0M700 440C760 500 780 540 790 600M1040 283C1060 380 1040 480 1080 600" strokeWidth="12" />
         <path d="M560 0C600 120 700 170 872 190M470 250 640 480M1052 400 1184 420M872 190 1184 200M745 395 900 520 1055 500M900 520 910 600" strokeWidth="7" />
       </g>
-      <g fill="none" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M640 483C664 470 682 458 700 440 760 380 790 330 880 330 886 280 872 240 872 190L1010 195" stroke="#111317" strokeWidth="13" />
-        <path d="M640 483C664 470 682 458 700 440 760 380 790 330 880 330 886 280 872 240 872 190L1010 195" stroke="#ffb224" strokeWidth="7" />
+      <g fill="none" strokeLinecap="round" strokeLinejoin="round" className={motion.route}>
+        <path className={motion.line} pathLength={1} d="M640 483C664 470 682 458 700 440 760 380 790 330 880 330 886 280 872 240 872 190L1010 195" stroke="#111317" strokeWidth="13" />
+        <path className={motion.line} pathLength={1} d="M640 483C664 470 682 458 700 440 760 380 790 330 880 330 886 280 872 240 872 190L1010 195" stroke="#ffb224" strokeWidth="7" />
       </g>
       <circle cx="640" cy="483" r="13" fill="#fff" stroke="#111317" strokeWidth="6" />
-      <path d="M1010 199c-27-35-32-45-32-56a32 32 0 0164 0c0 11-5 21-32 56z" fill="#111317" />
-      <circle cx="1010" cy="143" r="11" fill="#ffb224" />
+      <g className={motion.pin}>
+        <path d="M1010 199c-27-35-32-45-32-56a32 32 0 0164 0c0 11-5 21-32 56z" fill="#111317" />
+        <circle cx="1010" cy="143" r="11" fill="#ffb224" />
+      </g>
       <g fontSize="20" fontWeight="600" fill="#111317">
-        <g transform="translate(764 92)"><rect width="196" height="66" rx="14" fill="#fff" /><text x="18" y="28" fontSize="18">Oakfield Bakery</text><text x="18" y="51" fontSize="16" fontWeight="400" fill="#5d636e">8 minutes by car</text></g>
+        <g className={motion.place} transform="translate(764 92)"><rect width="196" height="66" rx="14" fill="#fff" /><text x="18" y="28" fontSize="18">Oakfield Bakery</text><text x="18" y="51" fontSize="16" fontWeight="400" fill="#5d636e">8 minutes by car</text></g>
       </g>
     </svg>
   );

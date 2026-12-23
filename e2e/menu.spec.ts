@@ -22,3 +22,26 @@ test("the email button on another page opens the form", async ({ page }) => {
   await page.keyboard.press("Tab");
   await expect(page.getByLabel("Your name")).toBeFocused();
 });
+
+test("the bar hides on the way down, and comes back on the way up or with the keyboard", async ({ page }) => {
+  await page.goto("/get-online");
+  const bar = page.getByRole("banner");
+  await expect(bar).toBeInViewport();
+  await page.mouse.wheel(0, 1200);
+  await expect(bar).not.toBeInViewport();
+  await page.mouse.wheel(0, -200);
+  await expect(bar).toBeInViewport();
+  await page.mouse.wheel(0, 600);
+  await expect(bar).not.toBeInViewport();
+  await bar.getByRole("link").first().focus();
+  await page.keyboard.press("Tab");
+  await expect(bar).toBeInViewport();
+});
+
+test("with reduced motion on, the amber line is already drawn", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  for (const path of ["/", "/get-online", "/work"]) {
+    await page.goto(path);
+    expect(await page.evaluate(() => document.getAnimations().length)).toBe(0);
+  }
+});
