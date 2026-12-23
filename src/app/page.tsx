@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import type { CSSProperties } from "react";
+import { AmberLine } from "@/components/amber-line";
+import motion from "@/components/amber-line.module.css";
 import { ContactButtons } from "@/components/contact-buttons";
 import { ContactPanel } from "@/components/contact-panel";
 import { HeroStage, InstagramPicture, MenuPicture, Roads, SearchPicture } from "@/components/drawings/bakery";
@@ -66,18 +69,21 @@ export default function HomePage() {
       <section className="on-dark bg-ink py-section text-white">
         <div className="shell">
           <h2>{home.how.heading}</h2>
-          <ol className="mt-14 grid grid-cols-4 gap-9 max-md:grid-cols-1 max-md:gap-[34px]">
-            {home.how.steps.map((step, index) => (
-              <li
-                key={step.title}
-                className="relative max-md:pl-[76px] not-last:before:absolute not-last:before:top-6 not-last:before:-right-9 not-last:before:left-[52px] not-last:before:h-1 not-last:before:bg-amber not-last:before:content-[''] max-md:not-last:before:top-[52px] max-md:not-last:before:right-auto max-md:not-last:before:-bottom-[34px] max-md:not-last:before:left-6 max-md:not-last:before:h-auto max-md:not-last:before:w-1"
-              >
-                <b className="relative z-[1] mb-6 grid size-[52px] place-items-center rounded-full bg-amber text-[22px] font-semibold text-ink max-md:absolute max-md:top-0 max-md:left-0 max-md:mb-0">{index + 1}</b>
-                <h3>{step.title}</h3>
-                <p className="mt-2 max-w-[26ch] text-dim max-md:max-w-none">{step.text}</p>
-              </li>
-            ))}
-          </ol>
+          <AmberLine>
+            <ol className="mt-14 grid grid-cols-4 gap-9 max-md:grid-cols-1 max-md:gap-[34px]">
+              {home.how.steps.map((step, index) => (
+                <li
+                  key={step.title}
+                  style={{ "--i": index } as CSSProperties}
+                  className={`${motion.step} relative max-md:pl-[76px] not-last:before:absolute not-last:before:top-6 not-last:before:-right-9 not-last:before:left-[52px] not-last:before:h-1 not-last:before:bg-amber not-last:before:content-[''] max-md:not-last:before:top-[52px] max-md:not-last:before:right-auto max-md:not-last:before:-bottom-[34px] max-md:not-last:before:left-6 max-md:not-last:before:h-auto max-md:not-last:before:w-1`}
+                >
+                  <b className={`${motion.number} relative z-[1] mb-6 grid size-[52px] place-items-center rounded-full bg-amber text-[22px] font-semibold text-ink max-md:absolute max-md:top-0 max-md:left-0 max-md:mb-0`}>{index + 1}</b>
+                  <h3>{step.title}</h3>
+                  <p className="mt-2 max-w-[26ch] text-dim max-md:max-w-none">{step.text}</p>
+                </li>
+              ))}
+            </ol>
+          </AmberLine>
         </div>
       </section>
 

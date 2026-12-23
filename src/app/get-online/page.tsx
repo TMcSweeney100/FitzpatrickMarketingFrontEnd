@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { AmberLine } from "@/components/amber-line";
 import { ContactButtons } from "@/components/contact-buttons";
 import { ContactPanel } from "@/components/contact-panel";
 import { RouteMap, SearchLook, SocialFeed, WebsitePages } from "@/components/drawings/get-online";
@@ -50,9 +51,9 @@ export default function GetOnlinePage() {
           <p className="mt-4 max-w-[56ch] text-sub text-mute">{words.journey.sub}</p>
 
           <div className="relative mt-14 overflow-hidden rounded-3xl bg-[#e9edf2] p-7 max-md:mt-10 max-md:overflow-visible max-md:rounded-none max-md:bg-transparent max-md:p-0">
-            <div className="absolute inset-0 overflow-hidden max-md:relative max-md:h-[336px] max-md:rounded-[20px] max-md:bg-[#e9edf2]">
+            <AmberLine className="absolute inset-0 overflow-hidden max-md:relative max-md:h-[336px] max-md:rounded-[20px] max-md:bg-[#e9edf2]">
               <RouteMap className="absolute top-0 right-0 h-full w-[1184px] max-lg:w-[940px] max-md:-top-[50px] max-md:-right-[81px] max-md:h-[450px] max-md:w-[calc(100%+81px)]" />
-            </div>
+            </AmberLine>
             <div className="relative w-[min(500px,46%)] rounded-[18px] bg-white p-9 max-md:w-auto max-md:rounded-none max-md:bg-transparent max-md:px-0 max-md:pt-7 max-md:pb-0">
               <Part {...words.google} />
             </div>
